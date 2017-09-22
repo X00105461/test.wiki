@@ -20,3 +20,5 @@ Defines a quality model with 8 quality characteristics:
 
 ## Requirements of engineering
 ![requirements of engineering](https://image.slidesharecdn.com/requirementsengineering-141017230256-conversion-gate02/95/requirements-engineering-process-in-software-engineering-6-638.jpg?)
+
+More information is available [here](https://elearning.it-tallaght.ie/course/view.php?id=2644) on the moodle page of Software Quality Assurance and Testing
