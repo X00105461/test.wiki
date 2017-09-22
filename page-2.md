@@ -37,3 +37,4 @@ Defines a quality model with 8 quality characteristics:
 
 More information is available [here](https://elearning.it-tallaght.ie/course/view.php?id=2644) on the moodle page of Software Quality Assurance and Testing
 
+
