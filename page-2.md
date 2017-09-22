@@ -1,11 +1,5 @@
-# 1. Articulate the concept of quality in software
-# 2. Manage the software defect process
-# 3. Devise and implement unit tests
-# 4. Develop appropriate functional tests
-# 5. Utilize tools to automate the source code management process
-# 6. Develop software scalability testing model
-# 7. Implement project management methods
 
+# 2. Manage the software defect process
 
 A **software product** displays quality to the extent that it satisfies all aspects of a
 customer’s needs.</p>
@@ -23,3 +17,6 @@ Defines a quality model with 8 quality characteristics:
 - Security
 - Maintainability
 - Portability
+
+## Requirements of engineering
+![requirements of engineering](https://image.slidesharecdn.com/requirementsengineering-141017230256-conversion-gate02/95/requirements-engineering-process-in-software-engineering-6-638.jpg?)
