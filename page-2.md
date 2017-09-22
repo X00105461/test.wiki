@@ -1,1 +1,2 @@
-<h1>2. Manage the software defect process</h1>
+<h1>4. Develop appropriate functional tests
+</h1>
