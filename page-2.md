@@ -7,10 +7,10 @@
 # 7. Implement project management methods
 
 
-<p>A **software product** displays quality to the extent that it satisfies all aspects of a
+A **software product** displays quality to the extent that it satisfies all aspects of a
 customer’s needs.</p>
 <p>Quality must be built into every step of the software process
-(from cradle to grave)</p>
+(from cradle to grave)
 
 **ISO/IEC 25010:2011**
 An international standard for the evaluation of software quality
